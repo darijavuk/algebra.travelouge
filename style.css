@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+/*
+
+Typography
+
+*/
+
+.h1 {
+    font-family: "Rubik", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 125%;
+}
+
+.h2 {
+    font-family: "Rubik", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 125%;
+}
+
+.p {
+    font-family: "Rubik", sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 150%;
+}
+
+.em {
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+}
+
+.small {
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+    text-align: center;
+}
+
+/*
+
+Colors
+
+*/
+
+.color-primary {
+    color: #50AD9C;
+}
+
+.color-text {
+    color: #1A1A1A;
+}
+
+.color-text-muted {
+    color: #808080;
+}
+
+.color-gray-light {
+    color: #EEEEEE;
+}
+
+.bg-color-primary {
+    color: #50AD9C;
+}
+
+.bg-color-text {
+    color: #1A1A1A;
+}
+
+.bg-color-text-muted {
+    color: #808080;
+}
+
+.bg-color-gray-light {
+    color: #EEEEEE;
+}
+
+/*
+
+Link style
+
+*/
+
+a.active {
+    color: #50AD9C;
+    text-decoration: underline;
+}
+
+a.hover {
+    text-decoration: underline;
+}
+
+.navigation {
+    text-align: center;
+}
+
+.navigation-item:nth-child(n + 2) {
+    margin-left: 32px;
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.logo {
+    width: 379px;
+    height: 74px;
+    margin-bottom: 13px;
+}
+
+header {
+    text-align: center;
+    margin-top: 80px;
+}
+
+img {
+    width: 100%;
+    margin-top: 80px;
+}
+
+.date {
+    position: block;
+    margin-top: 16px;
+    margin-bottom: 17px;
+    margin-right: 32px;
+    margin-left: 0 8 0 8;
+}
